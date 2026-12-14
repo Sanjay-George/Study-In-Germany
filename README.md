@@ -20,6 +20,7 @@ A guide to studying in Germany. Please contribute by creating a PR or an issue!
 
 ## Find the courses / universities 🔍
 * Search programmes on [DAAD.DE](https://www2.daad.de/deutschland/studienangebote/international-programmes/en/result/)
+* Compare deadlines, IELTS, GRE and tuition of about 280 master's programs, with a link to each official page, on [MasterPlanEurope](https://masterplaneurope.com/germany) (free, independent)
 * Add relevant filters - Course Type, Field of Study, Course Language, etc.
 * For each programme, visit the university's website to understand important details such as:
 1. Deadlines (application, enrolment)
